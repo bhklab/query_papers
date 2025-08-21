@@ -1,0 +1,1 @@
+((breast[Title/Abstract]) AND (BRCA1[Title/Abstract])) AND humans[MeSH Terms]

@@ -1,0 +1,16 @@
+email = "your.email@example.com"
+retmax = 100
+
+# Optional date window (YYYY or YYYY/MM/DD)
+# date_start = "2015"
+# date_end = "2025/08/21"
+
+# Provide queries inline here OR point to a queries_dir below.
+# Queries use PubMed search syntax (see: https://pubmed.ncbi.nlm.nih.gov/help/#search-tags)
+# queries = [
+#   "BRCA1[Title/Abstract] AND breast cancer",
+#   "EGFR AND (lung[Title/Abstract])",
+# ]
+
+# Alternatively, put .txt files with one PubMed query per file and set this to the folder:
+# queries_dir = "inputs/queries"
